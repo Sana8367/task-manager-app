@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+  <div class="header">
+    <h1> Task Manager</h1>
+  </div>
+
+  <form id="taskForm">
+    <input type="text" id="taskInput" placeholder="Enter new task" required>
+    <button type="submit">Add</button>
+  </form>
+
+  <div class="filters">
+    <button onclick="setFilter('all')">All</button>
+    <button onclick="setFilter('completed')">Completed</button>
+    <button onclick="setFilter('pending')">Pending</button>
+  </div>
+
+  <div class="stats">
+    <span>Total: <b id="totalTasks">0</b></span>
+    <span>Completed: <b id="completedTasks">0</b></span>
+    <span>Pending: <b id="pendingTasks">0</b></span>
+  </div>
+
+  <div id="spinner" class="spinner"></div>
+
+  <p id="error"></p>
+
+  <ul id="taskList"></ul>
+
+</div>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
